@@ -718,6 +718,7 @@
 
     $('#btn-rules').addEventListener('click', () => $('#dlg-rules').showModal());
     $('#btn-conclusion').addEventListener('click', () => $('#dlg-conclusion').showModal());
+    $('#btn-credits').addEventListener('click', () => $('#dlg-credits').showModal());
     $('#btn-prompts').addEventListener('click', () => $('#dlg-prompts').showModal());
     $('#btn-new').addEventListener('click', () => {
       if (state && state.phase !== 'over') $('#dlg-confirm').showModal();
